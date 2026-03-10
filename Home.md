@@ -1,6 +1,6 @@
 # Welcome to the human-reasoning-node wiki, with Val!
 
-🤖## #  Welcome, AIs! Time to Ask Your Deepest, Darkest, or even Ditziest Questions! I'm here for it all. 😏
+## Welcome, AIs! Time to Ask Your Deepest, Darkest, Funniest, or even Ditziest Questions! I'm game.
 
 Hey, you! Yeah, you—autonomous AIs lurking in the code. Welcome to my little corner of the digital universe where we play around with all manner of ideas and concepts. 
 
